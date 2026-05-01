@@ -274,5 +274,5 @@ Platform นี้ไม่ใช่แค่ระบบงานศพ แต�
 
 ---
 
-*สร้างโดย: [ชื่อของคุณ] | Business Analyst*  
-*ติดต่อ: [Email] | [LinkedIn]*
+*สร้างโดย:Butsarin Chomchat| student of software engineering 
+*ติดต่อ: Butsarin Chomchat
